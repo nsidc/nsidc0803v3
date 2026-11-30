@@ -39,7 +39,7 @@ From the main repo directory here, the initial means of running the code is:
 
 `python seaice_goddard.py <gridid> <startdate> <enddate>`
 
-eg
+eg, as user "scotts" [this dirname is hardcoded at the moment!]
 
 `python seaice_goddard.py psn25 20240315 20240315`
 
