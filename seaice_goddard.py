@@ -212,8 +212,8 @@ def get_tbs_cal(
     date,
     tb_list,
     # TODO: This is an intentional "error" until the mount gets fixed
-    #srcdir_='/share/apps/nsidc0802/nsidc0802/dev/scotts/tb_gw1am2_cal/{gridid}/{year}/{month}',
-    srcdir_='/share/apps/nsidc0803/nsidc0802/dev/scotts/tb_gw1am2_cal/{gridid}/{year}/{month}',
+    #srcdir_='/share/apps/nsidc0803/nsidc0802/dev/scotts/tb_gw1am2_cal/{gridid}/{year}/{month}',
+    srcdir_='/share/apps/nsidc0802/nsidc0802/dev/scotts/tb_gw1am2_cal/{gridid}/{year}/{month}',
     bfn_='tb_gw1am2_cal_{gridid}_{chanres}_{ymd}.dat'
 ):
     """Return a dictionary of the 0001 TB fields"""
